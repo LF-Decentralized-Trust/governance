@@ -1,10 +1,9 @@
 teams:
   - name: artwork-maintainers
     maintainers:
-      - ryjones
+      - minyu66
     members:
       - bthomasco
-      - minyu66
   - name: calendar
     maintainers:
       - ryjones
