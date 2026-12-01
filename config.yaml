@@ -1,5 +1,5 @@
 teams:
-  - name: artwork-maintainers
+  - name: artwork-managers
     maintainers:
       - minyu66
     members:
@@ -72,8 +72,8 @@ teams:
       - tock-ibm
 repositories:
   - name: artwork
-    maintainers:
-      artwork-maintainers: maintain
+    teams:
+      artwork-managers: maintain
     visibility: public
   - name: contribute
     teams:
