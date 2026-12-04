@@ -97,5 +97,6 @@ The Governing Board will appoint 5 people from the list of TAC Nominees excludin
 
 ## TAC Chair/Vice Chair Election
 
-* 03 Dec 2026 - 14 Dec 2026 Incoming TAC elects the new TAC chair and vice chair
+* 04 Dec 2026 - 11 Dec 2026 0700 PST Self-nominations for TAC chair and vice chair
+* 11 Dec 2026 0700 PST - 24 Dec 2026 0700 PST Incoming TAC elects the new TAC chair and vice chair
 
