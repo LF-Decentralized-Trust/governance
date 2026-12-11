@@ -2,6 +2,8 @@
 
 # 2025 Q3 Hyperledger Solang
 
+**Approved by the LF Decentralized Trust TAC:** 2025-09-18 ([record](../../meeting-minutes/2025/2025-09-18.md))
+
 # Project Health
 
 We are introducing Solang to the Stellar ecosystem through the Solang Playground, available at: https://solang.io/.

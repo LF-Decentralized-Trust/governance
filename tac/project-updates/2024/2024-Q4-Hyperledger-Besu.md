@@ -2,6 +2,8 @@
 
 # 2024 Q4 Hyperledger Besu
 
+**Approved by the LF Decentralized Trust TAC:** 2025-04-03 ([record](../../meeting-minutes/2025/2025-04-03.md))
+
 ## Project Health
 
 The Besu project continues to thrive. [Fleet Mode](https://consensys.io/blog/besu-fleet-the-future-of-rpc-scaling) has bolstered interest in Besu from public blockchain networks and private chains, with both Layer 2 and RPC providers considering Besu for their infrastructure. Community activity on Discord is stable, though external contributions are at a seasonal lull. Overall, the project remains healthy. 

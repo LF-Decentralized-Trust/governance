@@ -2,6 +2,8 @@
 
 # 2024 Q4 Hyperledger Identus
 
+**Approved by the LF Decentralized Trust TAC:** 2024-11-07 ([record](../../meeting-minutes/2024/2024-11-07.md))
+
 Created by Javier Ribó with input from other maintainers
 
 

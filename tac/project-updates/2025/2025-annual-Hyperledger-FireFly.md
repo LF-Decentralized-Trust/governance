@@ -2,6 +2,8 @@
 
 # 2025 Annual Review Hyperledger FireFly
 
+**Approved by the LF Decentralized Trust TAC:** 2025-04-17 ([record](../../meeting-minutes/2025/2025-04-17.md))
+
 ### Project Health
 
 Hyperledger FireFly released version 1.3.2, an upgrade over V1.2 where FireFly was at the beginning of the year. We have seen continued contributions in the community including major additions such as the Cardano connector (Sundaelabs). Additionally, the maintainer base for [Paladin](https://www.lfdecentralizedtrust.org/blog/announcing-paladin-an-lf-decentralized-trust-lab-for-programmable-privacy-on-evm), a Linux Foundation Decentralized Trust Lab, has a significant maintainer overlap, with 4,000 commits of FireFly-related code contributed in the last six months. The community is exploring the potential of Paladin being a FireFly connector.

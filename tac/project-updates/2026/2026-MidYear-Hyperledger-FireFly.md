@@ -2,6 +2,8 @@
 
 # 2026 MidYear Hyperledger FireFly
 
+**Approved by the LF Decentralized Trust TAC:** 2026-11-12 ([record](../../meeting-minutes/2026/2026-11-12.md))
+
 ## Project Health
 
 Hyperledger FireFly is healthy and active across the whole project — core, connectors, transaction manager, CLI, Helm charts, sandbox, common libraries, and the doc site. The main story of H1 2026 is the move of every FireFly repository into its own dedicated `hyperledger-firefly` GitHub organization, and the coordinated v1.5.0 release on August 4, 2026 — the first release cut from the new org.

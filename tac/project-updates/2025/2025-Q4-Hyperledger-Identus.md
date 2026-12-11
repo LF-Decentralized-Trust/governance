@@ -2,6 +2,8 @@
 
 # 2025 Q4 Hyperledger Identus
 
+**Approved by the LF Decentralized Trust TAC:** 2025-12-11 ([record](../../meeting-minutes/2025/2025-12-11.md))
+
 ## Project Health
 
 The [LF Decentralized Trust Identus LFX Insight Dashboard](https://insights.linuxfoundation.org/project/open-enterprise-agent?timeRange=past365days&start=2024-11-19&end=2025-11-19) shows that we sustained **16 active contributors** during the past quarter with a **46% quarterly contributor retention rate**. The project stayed active on **307 of the last 365 days**, merged pull requests within **6 days on average**, and processed roughly **300 new pull requests per month**, highlighting a healthy development cadence. At the same time, the dashboard reiterates our dependency on a small set of contributors (3 people and essentially 1 sponsoring organization supplying >51% of the work) and a 43-day average issue resolution time, so expanding reviewer bandwidth and triage capacity remains a priority.

@@ -2,6 +2,8 @@
 
 # 2025 Annual Review Solang
 
+**Approved by the LF Decentralized Trust TAC:** 2025-05-15 ([record](../../meeting-minutes/2025/2025-05-15.md))
+
 ## Project Health
 
 Although Solang's [LFX Insights Dashboard](https://insights.lfx.linuxfoundation.org/foundation/lf-decentralized-trust/overview/github?project=solang&routedFrom=Github&bestPractice=false) shows a decrease in activity, the project is on track to support Stellar's Soroban smart contract platform.

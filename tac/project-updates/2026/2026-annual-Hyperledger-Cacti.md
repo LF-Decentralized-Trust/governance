@@ -2,6 +2,8 @@
 
 # 2026 Annual Review of Hyperledger Cacti
 
+**Approved by the LF Decentralized Trust TAC:** 2026-03-26 ([record](../../meeting-minutes/2026/2026-03-26.md))
+
 ## Project Health and Highlights
 
 - Overall, the project is progressing in its mission and fulfilling its goals, despite meeting setbacks related to the reduction of active maintainers.

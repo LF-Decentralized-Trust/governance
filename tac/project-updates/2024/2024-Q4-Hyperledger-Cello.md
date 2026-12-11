@@ -2,6 +2,8 @@
 
 # 2024 Q4 Hyperledger Cello
 
+**Approved by the LF Decentralized Trust TAC:** 2025-01-16 ([record](../../meeting-minutes/2025/2025-01-16.md))
+
 ## Project Health
 
 The Hyperledger Cello project maintains strong momentum and good health. Our key accomplishments and initiatives this quarter include:

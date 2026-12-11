@@ -1,5 +1,6 @@
 # **Trust Over IP Foundation 2025 Annual Report**
 
+**Approved by the LF Decentralized Trust TAC:** 2026-07-16 ([record](../../meeting-minutes/2026/2026-07-16.md))
 
 ### **Executive Summary**
 

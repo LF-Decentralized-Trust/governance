@@ -2,6 +2,8 @@
 
 # 2024 Q4 Hyperledger Iroha
 
+**Approved by the LF Decentralized Trust TAC:** 2024-11-21 ([record](../../meeting-minutes/2024/2024-11-21.md))
+
 | Iroha 2: [website](https://iroha.tech/) | Iroha 2: [documentation](https://docs.iroha.tech/)  |
 | :---- | :---- |
 

@@ -2,6 +2,8 @@
 
 # 2025 Annual Review Hyperledger Iroha
 
+**Approved by the LF Decentralized Trust TAC:** 2025-04-03 ([record](../../meeting-minutes/2025/2025-04-03.md))
+
 ## Project Health
 
 Hyperledger Iroha 2 has reached a significant milestone with the release of its MVP Core, 

@@ -2,6 +2,8 @@
 
 # 2026 Mid-Year Review: Besu
 
+**Approved by the LF Decentralized Trust TAC:** 2026-11-19 ([record](../../meeting-minutes/2026/2026-11-19.md))
+
 ## Progress Against 2026 Goals
 
 The 2026 annual review set six goals. Here is the status at mid-year:

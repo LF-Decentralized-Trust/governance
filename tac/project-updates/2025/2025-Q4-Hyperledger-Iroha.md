@@ -2,6 +2,8 @@
 
 # 2025 Q4 Hyperledger Iroha
 
+**Approved by the LF Decentralized Trust TAC:** 2025-12-11 ([record](../../meeting-minutes/2025/2025-12-11.md))
+
 # Project Health
 
 This quarter, Iroha 2 has maintained a stable, consistent development trajectory, with a strategic focus on enhancing functionality, scalability, and stability to meet the rigorous demands of commercial applications. Key focus areas include advancing its suitability for Central Bank Digital Currencies (CBDCs) and intergovernmental payment solutions. Concurrently, significant architectural improvements and the development of a new virtual machine are underway to provide foundational support for the upcoming SORA 3 public blockchain network (SORA Nexus), positioning Iroha 2 as a robust platform for both private and public blockchain implementations.

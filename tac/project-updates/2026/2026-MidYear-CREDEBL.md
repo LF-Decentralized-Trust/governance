@@ -2,6 +2,8 @@
 
 # 2026 Mid-Year Review CREDEBL
 
+**Approved by the LF Decentralized Trust TAC:** 2026-11-19 ([record](../../meeting-minutes/2026/2026-11-19.md))
+
 ## Project Health
 
 CREDEBL continued active development during the first half of 2026, with coordinated work across the platform, agent controller, Studio, installer, mobile SDK, and documentation repositories. The May 2026 v2.2.0 releases delivered a significant expansion of OpenID4VC issuance and verification, trust and ecosystem capabilities, and deployment support.

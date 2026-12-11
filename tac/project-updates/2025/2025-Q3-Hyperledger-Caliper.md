@@ -2,6 +2,8 @@
 
 # 2025 Q3 Hyperledger Caliper
 
+**Approved by the LF Decentralized Trust TAC:** 2025-10-02 ([record](../../meeting-minutes/2025/2025-10-02.md))
+
 ## Project Health
 
 Caliper is a fairly mature and stable tool for Hyperledger Fabric benchmarking and as such is in maintenance mode at this time. It supports Fabric 2.5 LTS and also works with Fabric 3.x releases. Hyperledger Caliper will officially support Fabric 3.x once an LTS release (ie production ready version) is made available.

@@ -2,6 +2,8 @@
 
 # 2025 Q4 Hyperledger Solang
 
+**Approved by the LF Decentralized Trust TAC:** 2025-11-20 ([record](../../meeting-minutes/2025/2025-11-20.md))
+
 # Project Health
 
 We are in the final stages of launching Solang Playground to Solidity developers. We have implemented a modern UI/UX and are applying the final tweaks.

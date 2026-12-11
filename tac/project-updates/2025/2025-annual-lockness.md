@@ -2,6 +2,8 @@
 
 # 2025 Annual Review Lockness
 
+**Approved by the LF Decentralized Trust TAC:** 2025-08-14 ([record](../../meeting-minutes/2025/2025-08-14.md))
+
 ## Project Health
 
 See [LFX Insights](https://insights.linuxfoundation.org/project/lockness/repository/lfdt-lockness?timeRange=past365days).

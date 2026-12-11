@@ -2,6 +2,8 @@
 
 # 2025 Q3 Hyperledger Cacti
 
+**Approved by the LF Decentralized Trust TAC:** 2025-09-18 ([record](../../meeting-minutes/2025/2025-09-18.md))
+
 # Project Health
 
 - Unfortunately, we had a major setback in the form of losing Accenture's maintainers, including Peter Somogyvari, who had ably led the maintenance and evangelization of the project from its inception.

@@ -2,6 +2,8 @@
 
 # 2026 Mid-Year Review of Web3j
 
+**Approved by the LF Decentralized Trust TAC:** 2026-10-22 ([record](../../meeting-minutes/2026/2026-10-22.md))
+
 # Progress Against 2026 Goals
 
 This review covers progress since the 2026 annual review through August 15, 2026, with monthly usage metrics from July through September 30, a September maturity snapshot and a development and maintenance update dated October 21, 2026. The original LFX activity figures and release list retain their August reporting cutoff. The newer metrics below have their own stated periods and scopes. Web3j remains an `incubation` project.

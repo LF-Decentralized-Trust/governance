@@ -2,6 +2,8 @@
 
 # 2025 Annual Hyperledger Cello
 
+**Approved by the LF Decentralized Trust TAC:** 2025-05-22 ([record](../../meeting-minutes/2025/2025-05-22.md))
+
 ## Project Health
 
 The [Hyperledger Cello](https://github.com/hyperledger-cello/cello) project is more mature this quarter, and we continue to focus on the v1.1 release after the v1.0 version. 

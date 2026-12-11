@@ -7,6 +7,8 @@ grand_parent: Project Updates
 
 # Fabric & Fabric-X Annual Report
 
+**Approved by the LF Decentralized Trust TAC:** 2026-03-12 ([record](../../meeting-minutes/2026/2026-03-12.md))
+
 ## Governance Model Changes
 
 In 2025, the Hyperledger Fabric project underwent a significant governance restructuring with the introduction of Fabric-X as a formal sub-project. The [Technical Charter was amended](https://github.com/hyperledger/fabric/pull/5223) (merged September 11, 2025) to establish two sub-projects, each with their own Technical Steering Committee (TSC):

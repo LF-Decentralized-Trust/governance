@@ -2,6 +2,8 @@
 
 # 2024 Q4 Hyperledger Indy
 
+**Approved by the LF Decentralized Trust TAC:** 2024-11-21 ([record](../../meeting-minutes/2024/2024-11-21.md))
+
 Created by Stephen Curran and Lynn Bendixsen with input from the Hyperledger Indy community.
 
 ## Sub-Projects

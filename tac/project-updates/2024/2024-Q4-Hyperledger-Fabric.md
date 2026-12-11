@@ -2,6 +2,8 @@
 
 # 2024 Q4 Hyperledger Fabric
 
+**Approved by the LF Decentralized Trust TAC:** 2024-10-31 ([record](../../meeting-minutes/2024/2024-10-31.md))
+
 ## Project Health
 
 Hyperledger Fabric is fairly mature and stable with a v2.5 long-term support (LTS) release and a new v3.0 release.

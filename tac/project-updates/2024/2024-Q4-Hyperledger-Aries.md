@@ -2,6 +2,8 @@
 
 # 2024 Q4 Hyperledger Aries
 
+**Approved by the LF Decentralized Trust TAC:** 2024-11-14 ([record](../../meeting-minutes/2024/2024-11-14.md))
+
 ## Project Health
 
 Work on [Hyperledger Aries] related projects continues at a healthy pace, albeit

@@ -2,6 +2,8 @@
 
 # 2026 Mid-Year Review of Hyperledger Cacti
 
+**Approved by the LF Decentralized Trust TAC:** 2026-11-12 ([record](../../meeting-minutes/2026/2026-11-12.md))
+
 ## Progress Against 2026 Goals
 
 ### 1. Prioritize Project Cleanup and High-Demand Packages

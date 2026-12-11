@@ -2,6 +2,8 @@
 
 # 2026 Annual Review AnonCreds
 
+**Approved by the LF Decentralized Trust TAC:** 2026-09-17 ([record](../../meeting-minutes/2026/2026-09-17.md))
+
 ## Project Health
 
 AnonCreds LFX Insights Page for [Calendar Year 2025](https://insights.lfx.linuxfoundation.org/foundation/lf-decentralized-trust/overview/github?project=anoncreds&routedFrom=Github&dateFilters=2025-01-01%20to%202025-12-31&dateRange=2025-01-01%20to%202025-12-31&compare=PP&granularity=month&hideBots=true) (v. [2024](https://insights.lfx.linuxfoundation.org/foundation/lf-decentralized-trust/overview/github?project=anoncreds&routedFrom=Github&dateFilters=2024-01-01%20to%202024-12-31&dateRange=2024-01-01%20to%202024-12-31&compare=PP&granularity=month&hideBots=true))  and for [Q1 2026 Oct-Dec.](https://insights.lfx.linuxfoundation.org/foundation/lf-decentralized-trust/overview/github?project=anoncreds&routedFrom=Github&dateFilters=2025-10-01%20to%202025-12-31&dateRange=2025-10-01%20to%202025-12-31&compare=PP&granularity=month&hideBots=true) (v. [Q4 2025](https://insights.lfx.linuxfoundation.org/foundation/lf-decentralized-trust/overview/github?project=anoncreds&routedFrom=Github&dateFilters=2025-07-01%20to%202025-09-30&dateRange=2025-07-01%20to%202025-09-30&compare=PP&granularity=month&hideBots=true)).

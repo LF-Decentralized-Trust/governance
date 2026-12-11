@@ -2,6 +2,8 @@
 
 # 2025 Annual Review Web3j
 
+**Approved by the LF Decentralized Trust TAC:** 2025-04-03 ([record](../../meeting-minutes/2025/2025-04-03.md))
+
 ## Project Health
 
 LF Decentralized Trust Web3j [LFX Insights Dashboard](https://insights.lfx.linuxfoundation.org/foundation/lf-decentralized-trust/overview/github?project=web3j)

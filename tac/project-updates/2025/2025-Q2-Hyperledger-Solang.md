@@ -2,6 +2,8 @@
 
 # 2025 Q2 Hyperledger Solang
 
+**Approved by the LF Decentralized Trust TAC:** 2025-08-14 ([record](../../meeting-minutes/2025/2025-08-14.md))
+
 # Project Health
 
 We are in the process of preparing Solang for launch to Stellar's developer audience. We have applied to a mentorship program, through which the mentee will work on Solang/Stellar integration-related tasks.

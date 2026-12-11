@@ -9,6 +9,8 @@ grand_parent: Project Updates
 
 # Hyperledger Iroha Annual Report
 
+**Approved by the LF Decentralized Trust TAC:** 2026-04-23 ([record](../../meeting-minutes/2026/2026-04-23.md))
+
 ## Governance Model Changes
 
 There were no material governance-model changes for Hyperledger Iroha in 2025.

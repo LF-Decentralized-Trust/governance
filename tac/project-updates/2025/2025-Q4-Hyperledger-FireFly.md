@@ -2,6 +2,8 @@
 
 # Project Health
 
+**Approved by the LF Decentralized Trust TAC:** 2026-01-22 ([record](../../meeting-minutes/2026/2026-01-22.md))
+
 This quarter, focus was on enhancements and hardening of the core transaction management and connectivity layers of FireFly. While there were no new formal version releases, significant development work was completed on the EVM Connector and FireFly Transaction Manager to improve transaction reliability and observability.
 
 Enhancements in the Connector Toolkit and implementation of the EVM Connector include:

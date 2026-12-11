@@ -2,6 +2,8 @@
 
 # 2025 Annual Review Cacti
 
+**Approved by the LF Decentralized Trust TAC:** 2025-03-20 ([record](../../meeting-minutes/2025/2025-03-20.md))
+
 ## Project Health
 
 Overall the project is in good health, chugging along and growing the maintainers as we speak. 

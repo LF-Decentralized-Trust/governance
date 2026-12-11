@@ -2,6 +2,8 @@
 
 # ToIP 2024 Annual Report
 
+**Approved by the LF Decentralized Trust TAC:** 2025-10-16 ([record](../../meeting-minutes/2025/2025-10-16.md))
+
 [Trust Over IP](https://trustoverip.org/) (ToIP) is a Joint Development Foundation (JDF) project that was founded as a standalone LF project in May 2020 and joined the LF Decentralized Trust (LFDT) umbrella in October 2024. 
 
 Since we are an emerging standards project, we do not (as a general rule) manage open source projects. Instead our Working Groups develop specifications, governance models, and guides for decentralized digital trust infrastructure based on an overall architectural model we call the ToIP stack.

@@ -2,6 +2,8 @@
 
 # 2025 Q3 Hyperledger Iroha
 
+**Approved by the LF Decentralized Trust TAC:** 2025-09-18 ([record](../../meeting-minutes/2025/2025-09-18.md))
+
 # Project Health
 
 Over the past quarter, the Iroha 2 project has remained stable, with a strong focus on expanding into commercial projects in the CBDC (Central Bank Digital Currency) domain while continuing to support the open-source community through functional enhancements.

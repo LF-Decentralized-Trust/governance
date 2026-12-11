@@ -4,6 +4,7 @@
 
 # Smoot – 2025 Annual Review
 
+**Approved by the LF Decentralized Trust TAC:** 2026-09-24 ([record](../../meeting-minutes/2026/2026-09-24.md))
 
 ## Project Health
 
