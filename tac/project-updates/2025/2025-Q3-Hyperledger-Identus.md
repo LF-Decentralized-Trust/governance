@@ -2,6 +2,8 @@
 
 # 2025 Q3 Hyperledger Identus
 
+**Approved by the LF Decentralized Trust TAC:** 2025-09-18 ([record](../../meeting-minutes/2025/2025-09-18.md))
+
 ## Project Health
 
 The [LF Decentralized Trust Identus LFX Insight Dashboard](https://insights.linuxfoundation.org/project/open-enterprise-agent/development?timeRange=past180days&start=2025-02-28&end=2025-08-27) indicates growth of commits and PR having the same number of contributors.

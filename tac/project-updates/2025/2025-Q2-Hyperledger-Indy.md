@@ -2,6 +2,8 @@
 
 # 2025 Q2 Hyperledger Indy
 
+**Approved by the LF Decentralized Trust TAC:** 2025-05-08 ([record](../../meeting-minutes/2025/2025-05-08.md))
+
 ## Project Health
 
 Over the past quarter, the Indy community has been actively working on upgrading components to support Ubuntu 22.04, with significant collaboration happening on Discord. Key progress includes updates to CI/CD workflows, test automation, and the Indy VDR upgrade for Plenum. The project remains highly stable, with globally deployed networks running smoothly and ongoing efforts focused on long-term maintainability and security improvements.

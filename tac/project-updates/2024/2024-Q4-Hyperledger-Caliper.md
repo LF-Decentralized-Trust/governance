@@ -2,6 +2,8 @@
 
 # 2024 Q4 Hyperledger Caliper
 
+**Approved by the LF Decentralized Trust TAC:** 2025-01-09 ([record](../../meeting-minutes/2025/2025-01-09.md))
+
 ## Project Health
 
 * 2 active maintainers

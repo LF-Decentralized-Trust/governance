@@ -2,6 +2,8 @@
 
 # 2024 Q4 Hyperledger Cacti
 
+**Approved by the LF Decentralized Trust TAC:** 2024-12-05 ([record](../../meeting-minutes/2024/2024-12-05.md))
+
 ## Project Health
 
 - Cacti is doing great, there is steady interest in the project as interoperability is becoming more and more important to organizations wishing to deploy distributed ledger technologies.

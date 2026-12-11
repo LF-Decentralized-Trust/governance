@@ -7,6 +7,8 @@ grand_parent: Project Updates
 
 # Annual Report Web3j
 
+**Approved by the LF Decentralized Trust TAC:** 2026-04-23 ([record](../../meeting-minutes/2026/2026-04-23.md))
+
 ## Project Health
 
 LF Decentralized Trust Web3j [LFX Insights Dashboard](https://insights.lfx.linuxfoundation.org/foundation/lf-decentralized-trust/overview/github?project=web3j)

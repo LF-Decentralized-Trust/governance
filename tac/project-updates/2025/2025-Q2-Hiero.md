@@ -2,6 +2,8 @@
 
 # 2025 Q2 Hiero
 
+**Approved by the LF Decentralized Trust TAC:** 2025-08-14 ([record](../../meeting-minutes/2025/2025-08-14.md))
+
 ## Project Health
 
 Hiero has experienced a 45% increase in [active contributors](https://insights.linuxfoundation.org/project/hiero/contributors?timeRange=custom&start=2025-04-01&end=2025-06-12&widget=active-contributors) compared to the previous quarter. In recent months, the project successfully completed the transfer of Hedera owned components and is now focusing on the migration of community driven projects. Concurrently, we remain committed to advancing brand neutrality and are preparing for future releases under the Hiero namespace. In parallel, we have been actively preparing for the upcoming graduation application, which is scheduled for submission on August 1.

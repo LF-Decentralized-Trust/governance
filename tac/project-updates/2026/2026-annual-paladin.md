@@ -2,6 +2,8 @@
 
 # 2026 Annual Review Paladin
 
+**Approved by the LF Decentralized Trust TAC:** 2026-05-28 ([record](../../meeting-minutes/2026/2026-05-28.md))
+
 ## Project Health
 
 Paladin is a platform for programmable, privacy-preserving tokens on EVM.

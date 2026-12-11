@@ -2,6 +2,8 @@
 
 # 2026 Annual Review Lockness
 
+**Approved by the LF Decentralized Trust TAC:** 2026-04-23 ([record](../../meeting-minutes/2026/2026-04-23.md))
+
 ## Project Health
 
 [![LFX Health Score](https://insights.linuxfoundation.org/api/badge/health-score?project=lockness)](https://insights.linuxfoundation.org/project/lockness/repository/lfdt-lockness)

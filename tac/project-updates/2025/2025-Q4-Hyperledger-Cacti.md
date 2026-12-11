@@ -2,6 +2,8 @@
 
 # 2025 Q4 Hyperledger Cacti
 
+**Approved by the LF Decentralized Trust TAC:** 2025-11-20 ([record](../../meeting-minutes/2025/2025-11-20.md))
+
 # Project Health
 
 - We continued to be strongly aligned with the [IETF standard for cross-network asset transfers](https://datatracker.ietf.org/wg/satp/about/) with the [0.0.3-beta version release](https://github.com/hyperledger-cacti/cacti/pull/3922) of the SATP implementation. Continuous work in the Typescript and Rust implementations is being done to make the reference implementations production-ready.

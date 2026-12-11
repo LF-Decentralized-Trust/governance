@@ -2,6 +2,8 @@
 
 # 2024 Q4 Hyperledger Bevel
 
+**Approved by the LF Decentralized Trust TAC:** 2025-01-16 ([record](../../meeting-minutes/2025/2025-01-16.md))
+
 ## Project Health
 
 [Hyperledger Bevel LFX Insights page](https://insights.lfx.linuxfoundation.org/foundation/lf-decentralized-trust/overview?project=bevel&repository=&dateFilters=Last%20Year&dateRange=2023-01-01%20to%202023-12-31&compare=PP&granularity=month&hideBots=true)

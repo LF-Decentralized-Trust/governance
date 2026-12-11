@@ -2,6 +2,8 @@
 
 # 2025 Annual Review Hiero
 
+**Approved by the LF Decentralized Trust TAC:** 2025-05-15 ([record](../../meeting-minutes/2025/2025-05-15.md))
+
 ## Project Health
 
 The LFX Insights page of Hiero can be found [here](https://insights.lfx.linuxfoundation.org/foundation/lf-decentralized-trust/overview/github?project=hiero)

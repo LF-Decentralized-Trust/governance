@@ -2,6 +2,8 @@
 
 # 2026 Annual Review CREDEBL
 
+**Approved by the LF Decentralized Trust TAC:** 2026-04-30 ([record](../../meeting-minutes/2026/2026-04-30.md))
+
 ## Project Health
 
 LF Decentralized Trust CREDEBL [LFX Insights Dashboard](https://insights.linuxfoundation.org/project/credebl/contributors?timeRange=past365days&start=2025-04-24&end=2026-04-24)

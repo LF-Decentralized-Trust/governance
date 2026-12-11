@@ -2,6 +2,8 @@
 
 # 2026 Annual Review Hyperledger Indy
 
+**Approved by the LF Decentralized Trust TAC:** 2026-04-30 ([record](../../meeting-minutes/2026/2026-04-30.md))
+
 ## Project Health
 
 Reference: [Indy LFX Insights Page](https://insights.lfx.linuxfoundation.org/foundation/lf-decentralized-trust/overview/github?project=indy&repository=&routedFrom=Github)

@@ -9,6 +9,8 @@ grand_parent: Project Updates
 
 # 2026 Mid-Year Review of Hyperledger Fabric and Fabric-X
 
+**Approved by the LF Decentralized Trust TAC:** 2026-11-19 ([record](../../meeting-minutes/2026/2026-11-19.md))
+
 This review covers **1 January 2026 through 30 June 2026** and follows the [2026 annual review](2026-annual-Hyperledger-Fabric.md). It reports on both sub-projects of the Fabric umbrella: **Hyperledger Fabric** (referred to below as Fabric, the original architecture) and **Hyperledger Fabric-X** (the high-performance re-architecture).
 
 **PS** (17/November/2026): Fabric-X changed its name to [Chaguar](https://github.com/Chaguar/chaguar) and is now an [independent LFDT incubation project](https://github.com/LF-Decentralized-Trust/project-proposals/blob/main/proposals/incubation/chaguar.md).

@@ -2,6 +2,8 @@
 
 # 2024 Q4 Hyperledger AnonCreds
 
+**Approved by the LF Decentralized Trust TAC:** 2024-11-14 ([record](../../meeting-minutes/2024/2024-11-14.md))
+
 Created by Stephen Curran with input from the Hyperledger AnonCreds Maintainers.
 
 ## Implementation Repositories

@@ -2,6 +2,8 @@
 
 # 2026 Mid-Year Review Hyperledger Identus
 
+**Approved by the LF Decentralized Trust TAC:** 2026-11-19 ([record](../../meeting-minutes/2026/2026-11-19.md))
+
 This review covers activity since the [2026 annual review](2026-annual-Hyperledger-Identus.md), from 29 January through 16 September 2026. It follows the [mid-year review instructions](../mid-year-update-instructions.md) and reflects the project status at the time of writing.
 
 ## Project Health

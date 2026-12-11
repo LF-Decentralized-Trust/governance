@@ -2,6 +2,8 @@
 
 # 2025 Q2 Cacti
 
+**Approved by the LF Decentralized Trust TAC:** 2025-06-12 ([record](../../meeting-minutes/2025/2025-06-12.md))
+
 ## Project Health
 
 - We are forging ahead with the IETF SATP reference implementations, the codebase integration and a mentorship project proposal which was granted acceptance just a few days ago.

@@ -2,6 +2,8 @@
 
 # 2025 Q2 Hyperledger Aries
 
+**Approved by the LF Decentralized Trust TAC:** 2025-05-29 ([record](../../meeting-minutes/2025/2025-05-29.md))
+
 ## Project Health
 
 Although many of the projects that started in Hyperledger Aries continue at a great pace at the [OpenWallet Foundation], with this report the [Hyperledger Aries] project itself can be marked as Archived.

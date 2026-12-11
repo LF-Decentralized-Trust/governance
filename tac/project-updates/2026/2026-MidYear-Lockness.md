@@ -2,6 +2,8 @@
 
 # 2026 Mid-Year Lockness Report
 
+**Approved by the LF Decentralized Trust TAC:** 2026-11-19 ([record](../../meeting-minutes/2026/2026-11-19.md))
+
 # Project Health
 The project remains in a healthy, active state: [LFX Insights](https://insights.linuxfoundation.org/project/lockness/repository/lfdt-lockness).
 

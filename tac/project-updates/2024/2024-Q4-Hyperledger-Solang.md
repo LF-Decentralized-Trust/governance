@@ -2,6 +2,8 @@
 
 # 2024 Q4 Hyperledger Solang
 
+**Approved by the LF Decentralized Trust TAC:** 2025-03-27 ([record](../../meeting-minutes/2025/2025-03-27.md))
+
 ## Project Health
 
 * Hyperledger Solang development is going well, with the main focus on the Soroban target.

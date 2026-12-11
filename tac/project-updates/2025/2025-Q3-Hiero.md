@@ -2,6 +2,8 @@
 
 # Project Health
 
+**Approved by the LF Decentralized Trust TAC:** 2025-09-18 ([record](../../meeting-minutes/2025/2025-09-18.md))
+
 Hiero has recently achieved graduated status which highlights the project's maturity, achieved through rigorous evaluation of its legal, technical, community, and documentation aspects. Hiero is the first project that has graduated under the new LFDT standards which continue to develop in order to ensure that projects are able to be evaluated in a meticulous and careful way.
 
 At the moment, the hiero-ledger organization consists on [32 repositories](https://github.com/orgs/hiero-ledger/repositories) and continues to plan the inclusion of new projects designed to work together and provide additional support, strengthening the platform’s robustness and expanding its ecosystem.

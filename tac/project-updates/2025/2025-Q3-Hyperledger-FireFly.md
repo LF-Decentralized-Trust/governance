@@ -2,6 +2,8 @@
 
 # Project Health
 
+**Approved by the LF Decentralized Trust TAC:** 2025-10-16 ([record](../../meeting-minutes/2025/2025-10-16.md))
+
 The major milestone achieved this quarter was the release of Hyperledger FireFly v1.4.0. This new version marks a significant step forward, officially integrating the Cardano connector as a core blockchain plugin. This completes the multi-month effort mentioned in our last report thanks to the continued contributions from the Cardano team.
 
 Additionally, we welcome Simon Gellis from Sundae Labs as a new maintainer.

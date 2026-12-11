@@ -2,6 +2,8 @@
 
 # 2025 Q4 Hyperledger Indy
 
+**Approved by the LF Decentralized Trust TAC:** 2025-11-20 ([record](../../meeting-minutes/2025/2025-11-20.md))
+
 # Project Health
 
 Over the past quarter, the Indy community continued making progress on upgrading components to support Ubuntu 22.04. The project remains highly stable, with globally deployed networks running smoothly and ongoing efforts focused on long-term maintainability and security improvements.

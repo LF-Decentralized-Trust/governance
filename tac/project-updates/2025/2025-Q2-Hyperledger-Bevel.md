@@ -2,6 +2,8 @@
 
 # 2025 Q2 Hyperledger Bevel
 
+**Approved by the LF Decentralized Trust TAC:** 2025-06-05 ([record](../../meeting-minutes/2025/2025-06-05.md))
+
 ## Project Health
 
 The Bevel project is currently in a stable maturity state. Recently, we have updated some CI workflows and fixed typos. Our most significant improvement is a new logging system to improve visibility and facilitate easier debugging of playbook executions. This enhancement is still under review and was contributed by an external contributor.

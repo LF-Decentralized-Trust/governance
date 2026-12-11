@@ -2,6 +2,8 @@
 
 # 2025 Q3 Lockness
 
+**Approved by the LF Decentralized Trust TAC:** 2025-09-25 ([record](../../meeting-minutes/2025/2025-09-25.md))
+
 # Project Health
 
 The project is in a healthy and active state, with development focused on two major efforts: a significant upgrade to the CGGMP core protocol and a foundational rework of the `round-based` library. The CGGMP update has already resulted in new alpha releases, while the crucial `round-based` update is a key work-in-progress. Our community is engaged and growing; questions are being answered on Discord and GitHub, and we've seen a new, highly active outside contributor make significant contributions this quarter.

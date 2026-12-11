@@ -10,6 +10,8 @@ grand_parent: Project Updates
 
 # 2026 MidYear and Annual Review Minokawa
 
+**Approved by the LF Decentralized Trust TAC:** 2026-10-01 ([record](../../meeting-minutes/2026/2026-10-01.md))
+
 This is the first review of Minokawa and it covers
 **30 September 2025 through 31 August 2026**.
 

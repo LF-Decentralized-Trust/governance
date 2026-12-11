@@ -2,6 +2,8 @@
 
 # 2026 Mid Year Review Hiero
 
+**Approved by the LF Decentralized Trust TAC:** 2026-11-12 ([record](../../meeting-minutes/2026/2026-11-12.md))
+
 ## Project Health
 
 The Hiero project obtained an [Excellent health score](https://insights.linuxfoundation.org/project/hiero?timeRange=custom&start=2026-01-01&end=2026-08-12) in 2026. The project is positioned as part of the 10% projects that have been recognized for its overall commit activity, active contributors and community, active organizations and forked repos. It has also scored in the top 25% due to its popularity via stars. 

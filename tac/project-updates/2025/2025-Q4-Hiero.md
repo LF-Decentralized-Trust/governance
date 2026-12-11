@@ -2,6 +2,8 @@
 
 # Project Health
 
+**Approved by the LF Decentralized Trust TAC:** 2025-12-18 ([record](../../meeting-minutes/2025/2025-12-18.md))
+
 In the latest quarter, Hiero has grown considerably with new projects becoming part of the ecosystem. In recent TSC meetings, project maintainers conducted in-depth discussions and presentations of multiple project proposals and voted either to transfer the projects into the hiero-ledger organization or initiate new development aligned with the project specifications.
 
 The list of issues show the recent [project proposals approved in recent weeks](https://github.com/hiero-ledger/tsc/issues?q=is%3Aissue%20state%3Aclosed%20label%3A%22project%20proposal%22). The specifics of these new projects will be discussed in more detail in the **Overall Activity** section below.

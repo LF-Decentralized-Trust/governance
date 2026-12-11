@@ -2,6 +2,8 @@
 
 # 2025 Annual Review Hyperledger Aries
 
+**Approved by the LF Decentralized Trust TAC:** 2025-02-13 ([record](../../meeting-minutes/2025/2025-02-13.md))
+
 ## Project Health
 
 Hyperledger Aries LFX Insights Page for [Calendar Year 2024](https://insights.lfx.linuxfoundation.org/foundation/lf-decentralized-trust/overview/github?project=aries&routedFrom=Github&dateFilters=2024-01-01%20to%202024-12-31&dateRange=2024-01-01%20to%202024-12-31&compare=PP&granularity=month&hideBots=true) (v. [2023](https://insights.lfx.linuxfoundation.org/foundation/lf-decentralized-trust/overview/github?project=aries&routedFrom=Github&dateFilters=2023-01-01%20to%202023-12-31&dateRange=2023-01-01%20to%202023-12-31&compare=PP&granularity=month&hideBots=true))  and for [Q1 2025 Oct-Dec.](https://insights.lfx.linuxfoundation.org/foundation/lf-decentralized-trust/overview/github?project=aries&routedFrom=Github&dateFilters=2024-10-01%20to%202024-12-31&dateRange=2024-10-01%20to%202024-12-31&compare=PP&granularity=month&hideBots=true) (v. [Q4 2024](https://insights.lfx.linuxfoundation.org/foundation/lf-decentralized-trust/overview/github?project=aries&routedFrom=Github&dateFilters=2024-07-01%20to%202024-09-30&dateRange=2024-07-01%20to%202024-09-30&compare=PP&granularity=month&hideBots=true)).

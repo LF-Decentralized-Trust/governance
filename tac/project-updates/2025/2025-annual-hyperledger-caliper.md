@@ -2,6 +2,8 @@
 
 # 2025 Annual Review Hyperledger Caliper
 
+**Approved by the LF Decentralized Trust TAC:** 2025-04-17 ([record](../../meeting-minutes/2025/2025-04-17.md))
+
 ## Project Health
 
 Hyperledger Caliper is mature and stable with it's 0.6 release. Interest in Caliper still exists from questions asked on discord, PRs and Issues raised. There have been several small contributions recently to improve the newly added documentation format published at the end of last year. The majority of last years contributions were from the 2 Hyperledger mentees and 1 maintainer which resulted in a new documentation format being published,  improvements to the unit tests and a 0.6 release.

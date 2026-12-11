@@ -2,6 +2,8 @@
 
 # 2025 Q2 Hyperledger Iroha
 
+**Approved by the LF Decentralized Trust TAC:** 2025-06-05 ([record](../../meeting-minutes/2025/2025-06-05.md))
+
 ## Project Health
 
 Hyperledger Iroha 2 has maintained steady progress and regular development since its MVP release. 

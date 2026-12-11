@@ -2,6 +2,8 @@
 
 # 2026 Annual Review Hyperledger FireFly
 
+**Approved by the LF Decentralized Trust TAC:** 2026-04-09 ([record](../../meeting-minutes/2026/2026-04-09.md))
+
 ### Project Health
 
 Hyperledger FireFly continues to demonstrate strong health as a graduated project. LFX Insights rates the project as **Healthy** for the 2025 calendar year. The year was marked by two significant releases — v1.3.3 and v1.4.0 — with the latter delivering the Cardano connector as an officially supported plugin, completing a multi-quarter community effort. Across all FireFly repositories, the project accumulated 1,110 GitHub stars and 579 forks, averaged 166 new pull requests per month, and was active on 227 of 365 days. Nineteen contributors were active in the most recent quarter with a 50 % quarter-over-quarter retention rate.

@@ -2,6 +2,8 @@
 
 # 2026 Annual Review Identus
 
+**Approved by the LF Decentralized Trust TAC:** 2026-04-09 ([record](../../meeting-minutes/2026/2026-04-09.md))
+
 ## Project Health
 
 Following its transition to the Hyperledger Identus GitHub organization, the project continues to demonstrate steady, sustained development activity. Over the past 12 months, LFX Insights reports 37 active contributors, with approximately 51% quarterly retention, indicating a stable and engaged contributor base. Development activity was recorded on 313 of the last 365 days, reflecting consistent year-round [momentum](https://insights.linuxfoundation.org/project/open-enterprise-agent?timeRange=past365days&start=2025-02-10&end=2026-02-10).

@@ -1,5 +1,7 @@
 # Project Health
 
+**Approved by the LF Decentralized Trust TAC:** 2025-10-16 ([record](../../meeting-minutes/2025/2025-10-16.md))
+
 CREDEBL witnessed 23% increase in [active contributors](https://insights.linuxfoundation.org/project/credebl/contributors?timeRange=past180days&start=2025-06-21&end=2025-09-10&widget=active-contributors) in past 90 days. Currently, majority of the contributors are from AYANWORKS team, however, we are actively working with LFDT staff to increase the outreach to built a more diverse community of contributors.
 
 The Technical Steering Committee (TSC) is currently not actively meeting. Starting from this month, we plan to schedule a regular meeting of this TSC which primarily include adopting organizations of CREDEBL.

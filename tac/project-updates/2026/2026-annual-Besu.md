@@ -2,6 +2,8 @@
 
 # 2025 Annual Review Besu
 
+**Approved by the LF Decentralized Trust TAC:** 2026-05-28 ([record](../../meeting-minutes/2026/2026-05-28.md))
+
 ## Project Health
 
 Besu had a strong 2025, successfully delivering support for two major Ethereum hard forks (Pectra and Fusaka), making significant progress on performance optimization toward Gigagas targets, and continuing to mature its plugin architecture. Community engagement on Discord remained active, with particular interest around performance improvements and protocol development. The project delivered at least 7 major releases throughout the year, maintaining a consistent release cadence. Besu holds approximately 16-18% of Ethereum mainnet execution layer stake, maintaining its position as the third most popular execution client and contributing to healthy client diversity.

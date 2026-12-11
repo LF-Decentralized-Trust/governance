@@ -2,6 +2,8 @@
 
 # 2025 Annual Review Identus
 
+**Approved by the LF Decentralized Trust TAC:** 2025-01-30 ([record](../../meeting-minutes/2025/2025-01-30.md))
+
 ## Project Health
 
 LF Decentralized Trust Identus [LFX Insights Dashboard](https://insights.lfx.linuxfoundation.org/foundation/lf-decentralized-trust/reports/contributors?project=identus&bestPractice=false&dateFilters=Last%20Year&dateRange=2024-01-01%20to%202024-12-31&compare=PP&granularity=month&hideBots=true&repository=all)

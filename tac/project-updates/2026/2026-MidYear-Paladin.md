@@ -2,6 +2,8 @@
 
 # 2026 MidYear Review - Paladin
 
+**Approved by the LF Decentralized Trust TAC:** 2026-11-19 ([record](../../meeting-minutes/2026/2026-11-19.md))
+
 Paladin is a platform for programmable, privacy-preserving tokens on EVM.
 
 This report covers the period since the [2026 annual review](2026-annual-paladin.md).

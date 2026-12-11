@@ -2,6 +2,8 @@
 
 # 2025 Q2 Hyperledger FireFly
 
+**Approved by the LF Decentralized Trust TAC:** 2025-07-10 ([record](../../meeting-minutes/2025/2025-07-10.md))
+
 ## Project Health
 
 One major milestone this quarter was the merging of the Cardano connector. This has been a multi-month effort with significant contributions from the Cardano team. Their work has been instrumental in the integration, and they are expected to be nominated for maintainer roles soon.

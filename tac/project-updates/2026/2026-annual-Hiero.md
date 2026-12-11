@@ -2,6 +2,8 @@
 
 # 2026 Annual Review Hiero
 
+**Approved by the LF Decentralized Trust TAC:** 2026-04-23 ([record](../../meeting-minutes/2026/2026-04-23.md))
+
 ## Project Health
 
 2025 was a very exciting year for the Hiero project. Not only the project achieved graduated status in time for its 1st year anniversary, but it also continues to grow considerably in terms of projects adopted, contributions, community meetings and overall media/event exposure.
