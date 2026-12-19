@@ -9,24 +9,9 @@ teams:
       - ryjones
     members:
       - christinaharter
-      - Emily-Fisher-PR
       - davidwboswell
-      - jwagantall
-  - name: lf-staff
-    maintainers:
-      - ryjones
-    members:
       - Emily-Fisher-PR
-      - SeanBohan
-      - Tomaz-S-LFDT
-      - christinaharter
-      - daniela-barbosa
-      - davidwboswell
-      - hartm
       - jwagantall
-      - minyu66
-      - thelinuxfoundation
-      - tykeal
   - name: community
     maintainers:
       - ryjones
@@ -39,18 +24,35 @@ teams:
     maintainers:
       - mbrandenburger
     members:
-      - EnriqueL8
-      - OsamaRab3
-      - VRamakrishna
       - alvaropicazo
       - arsulegai
       - dmueller2001
+      - EnriqueL8
+      - giskard09
+      - grybniak
       - hendrikebbers
       - kkaur01
       - kmillikin
       - matthew1001
+      - OsamaRab3
       - tock-ibm
       - vipinsun
+      - VRamakrishna
+  - name: lf-staff
+    maintainers:
+      - ryjones
+    members:
+      - christinaharter
+      - daniela-barbosa
+      - davidwboswell
+      - Emily-Fisher-PR
+      - hartm
+      - jwagantall
+      - minyu66
+      - SeanBohan
+      - thelinuxfoundation
+      - Tomaz-S-LFDT
+      - tykeal
   - name: security-managers
     maintainers:
       - hartm
@@ -60,8 +62,6 @@ teams:
     maintainers:
       - EnriqueL8
     members:
-      - OsamaRab3
-      - VRamakrishna
       - arsulegai
       - dmueller2001
       - hendrikebbers
@@ -69,7 +69,9 @@ teams:
       - kmillikin
       - matthew1001
       - mbrandenburger
+      - OsamaRab3
       - tock-ibm
+      - VRamakrishna
 repositories:
   - name: artwork
     teams:
@@ -85,17 +87,17 @@ repositories:
       community: maintain
       tac: maintain
     visibility: public
+  - name: lab-proposals
+    teams:
+      lab-stewards: maintain
+      lf-staff: maintain
+      security-managers: read
+      tac: maintain
+    visibility: public
   - name: maintainer-days
     teams:
       community: maintain
       tac: maintain
-    visibility: public
-  - name: lab-proposals
-    teams:
-      security-managers: read
-      lab-stewards: maintain
-      tac: maintain
-      lf-staff: maintain
     visibility: public
   - name: project-proposals
     teams:
