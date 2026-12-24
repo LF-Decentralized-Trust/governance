@@ -24,20 +24,20 @@ teams:
     maintainers:
       - mbrandenburger
     members:
+      - aceshim
       - alvaropicazo
       - arsulegai
+      - carlyh-micb
+      - cendhu
       - dmueller2001
-      - EnriqueL8
+      - exploreriii
       - giskard09
       - grybniak
       - hendrikebbers
-      - kkaur01
-      - kmillikin
       - matthew1001
-      - OsamaRab3
-      - tock-ibm
+      - miguel-ambrona
+      - rojotek
       - vipinsun
-      - VRamakrishna
   - name: lf-staff
     maintainers:
       - ryjones
@@ -60,18 +60,18 @@ teams:
       - ryjones
   - name: tac
     maintainers:
-      - EnriqueL8
-    members:
       - arsulegai
+    members:
+      - aceshim
+      - carlyh-micb
+      - cendhu
       - dmueller2001
+      - exploreriii
       - hendrikebbers
-      - kkaur01
-      - kmillikin
       - matthew1001
       - mbrandenburger
-      - OsamaRab3
-      - tock-ibm
-      - VRamakrishna
+      - miguel-ambrona
+      - rojotek
 repositories:
   - name: artwork
     teams:
